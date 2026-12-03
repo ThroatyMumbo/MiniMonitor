@@ -16,3 +16,7 @@ Demo video w/ assembly instructions: https://youtu.be/4cU-10-ixeg
 - [VIXLW USB Video Capture dongle](https://www.amazon.com/dp/B08RMSJNW2)
 - [RCA Mount](https://www.amazon.com/dp/B07PFVD7XK)
 - [S-Video/4-pin Mini DIN](https://www.digikey.com/en/products/detail/kycon-inc/KMDVLX-4S-N-1/13901307)
+
+
+## Setup / Installation
+See [SETUP.md](SETUP.md)

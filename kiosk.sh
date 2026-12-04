@@ -1,5 +1,5 @@
 #!/bin/bash
-# Runs the capture app on this console and relaunches it if it crashes (exit codes: see capture_rig/main.py).
+# Runs the capture app on this console and relaunches it if it crashes (exit codes: see app/main.py).
 
 # The desktop reads ~/.profile too (with tty1 as its terminal), so never start inside it.
 if [ -n "$CAPTURE_KIOSK" ] || [ -n "$DISPLAY" ]; then
